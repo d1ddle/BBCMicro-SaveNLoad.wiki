@@ -9,3 +9,5 @@ Let's get started!
 - Disk Management
 - Loading & Saving a program
 - Using BBCMicro Save N Load
+- Write Program Breakdown
+- Read Program Breakdown
