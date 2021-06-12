@@ -12,6 +12,7 @@ Type into Beeb "*." or "*CAT" without the quotes, to show the catalogue of files
 If you don't see any file names, make sure you opened the right disk, as disks can be empty.
 
 To open a new disk or two disks, click on `File>Load Disk 0/1`, and open an .ssd
+
 To create a new .ssd from BeebEm, click on `File>Disk Options>New Disk 0/1`
 
 ![BeebEm File Options](https://github.com/d1ddle/BBCMicro-SaveNLoad/raw/main/wiki-assets/beeb2.png)
