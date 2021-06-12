@@ -7,6 +7,5 @@ Let's get started!
 ***
 
 - Disk Management
-- Loading a program
-- Saving a program
+- Loading & Saving a program
 - Using BBCMicro Save N Load
