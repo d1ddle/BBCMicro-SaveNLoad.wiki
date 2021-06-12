@@ -1,2 +1,0 @@
-Intro
-Loading a disk
