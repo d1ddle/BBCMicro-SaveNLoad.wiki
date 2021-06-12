@@ -26,7 +26,7 @@ Save the program if you edited the filename (`SAVE "READT1"`)
 
 Save File Config
 
-- File specifically for editing the read/write program Data and filename
+- File specifically for editing the read/write program DATA and filename
 
 Print Filename
 
