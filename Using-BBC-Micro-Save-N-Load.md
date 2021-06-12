@@ -4,7 +4,7 @@ Load the disk into BeebEm
 
 ## Running Write Program
 
-Load the Write (WRITET2) program (`*CAT` is always useful)
+Load the Write (`LOAD "WRITET2"`) program (`*CAT` is always useful)
 
 Edit the Write (WRITET2) program with your own DATA and filename (`LIST` is useful)
 
