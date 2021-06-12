@@ -1,6 +1,6 @@
 Once your disk is loaded (see Disk Management), and you have a list of files on the disk, take note of the name of the write program from my provided `.ssd` (releases page) (WRITET2).
 
-Next, type into BeebEm `LOAD "<filename>"` where <filename> is the name of the program. 
+Next, type into BeebEm `LOAD "<filename>"` where "<filename>" is the name of the program. 
 
 In this case, `LOAD "WRITET2"`. This'll load the program into memory.
 
@@ -28,7 +28,7 @@ Which replaces line 160 with `DATA HELLO HAYDEN`
 
 Rerun (`RUN`) the program and `HELLO HAYDEN` should print.
 
-To save this, type `SAVE "<filename>"` where <filename> is `WRITET2`: `SAVE "WRITET2"`.
+To save this, type `SAVE "<filename>"` where "<filename>" is `WRITET2`: `SAVE "WRITET2"`.
 
 If you get an error `Disk is read only`, make sure `File>Disk Options>Write Protect 0/1` are UNTICKED.
 
