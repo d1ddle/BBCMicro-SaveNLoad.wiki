@@ -6,7 +6,7 @@ Let's get started!
 
 ***
 
--Loading a disk
--Loading a program
--Saving a program
--Using BBCMicro Save N Load
+- Loading a disk
+- Loading a program
+- Saving a program
+- Using BBCMicro Save N Load
