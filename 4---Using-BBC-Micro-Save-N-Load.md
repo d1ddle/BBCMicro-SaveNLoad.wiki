@@ -30,4 +30,4 @@ Save File Config
 
 Print Filename
 
-- Print filename written/read to/from
+- Print filename written/read to/from (Fixed 1.1.0)
