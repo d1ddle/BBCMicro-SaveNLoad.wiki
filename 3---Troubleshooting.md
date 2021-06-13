@@ -22,12 +22,8 @@ Fix
 
 Caused by
 
-- 32K Memory Limit
-
-- 2 x 10^38 -> 2x10^-39 integer limit
-
-- 512Mb disk space limit (not tested on emulator or hardware with Turbo MMC)
+- A number of errors can cause an abrubt termination of the program due to how the program reaches the end of DATA. 
 
 Fix
 
-- Unknown
+- To find out which error causes this, `LIST` the program and find the line with `ON ERROR GOTO` somewhere (as of 1.1.0). This is the error handler. Replace the line but add a `REM` statement before the start of the line (and after the line number of course). In this case, `<line number> REM ON ERROR GOTO <line number>`. `REM` comments out the line and when the program is re-ran, displays the error. If the error is `OUT OF DATA AT LINE <line number>` then the program is working as it should; Check your DATA lines are not replacing each other (have different line numbers).
