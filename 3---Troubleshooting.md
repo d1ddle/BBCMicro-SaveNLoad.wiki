@@ -8,7 +8,7 @@ Fix
 
 - Make sure `File>Disk Options>Write Protect 0/1` is UNCHECKED
 
-## (Write) Program writes & prints some data/all data but gets stuck in a loop printing `FILE WRITING COMPLETE, ENDED AT VALUE FILE WRITING...`
+## (Write) Program gets stuck in a loop printing `FILE WRITING COMPLETE, ENDED AT VALUE FILE WRITING...`
 
 Caused by
 
