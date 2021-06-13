@@ -12,7 +12,7 @@ Fix
 
 Caused by
 
-- D$ value can't be determined so restarts line 130 (https://github.com/d1ddle/BBCMicro-SaveNLoad/blob/72756eeadf7d8b2b5152bdcf1a59c95b5182a020/source.txt#L16)
+- D$ value can't be determined so restarts line 130
 
 Fix
 
