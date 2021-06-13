@@ -14,8 +14,6 @@ Caused by
 
 - 32K Memory Limit
 
-- 252 Character Limit
-
 - 2 x 10^38 -> 2x10^-39 integer limit
 
 - 512Mb disk space limit (not tested on emulator or hardware with Turbo MMC)
